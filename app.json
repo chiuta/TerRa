@@ -3,7 +3,7 @@
   "slug": "terra",
   "name": "Pământul în timp real — Terminator · Lună · Sateliți",
   "version": "2.3.3",
-  "updated": "2026-11-19",
+  "updated": "2026-11-22",
   "description": "Harta și globul Pământului cu terminatorul zi/noapte, Luna, planetele, sateliții și un mod „Cer” (planetariu), într-un singur fișier HTML.",
   "egress": [
     {
@@ -26,8 +26,8 @@
   "storageKeys": [
     "terra.lang"
   ],
-  "sizeBytes": 3448232,
-  "sha256": "910846ae79fe822abc9fb80cf8bb75cb842f5faefd8f8a5cfcd8839c2d0ad04f",
+  "sizeBytes": 3448292,
+  "sha256": "f20b52dfdb42ada98c144d528e584852a3c669f14160364d8b4d619647aee421",
   "csp": {
     "present": true,
     "directives": {
@@ -41,7 +41,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self' data: blob: https:"
