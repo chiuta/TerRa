@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## 2.3.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 2.3.3 — 2026-11-19
 
 - Ortografie: „Şarpele” (de două ori), „Şevaletul” și „Năneşti” (cu sedilă) → „Șarpele”, „Șevaletul”, „Nănești” (cu virgulă dedesubt) în denumirile românești ale constelațiilor și în numele cazului „Nănești (Vrancea) 2001” din lista de cazuri raportate; „Türkmenbaşy” rămâne neschimbat (ş este litera corectă în turkmenă)
