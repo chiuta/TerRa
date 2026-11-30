@@ -5,14 +5,21 @@ for (const vp of [{w: 1280, h: 800}, {w: 390, h: 740}]) {
   const {browser, page, st} = await launch({w: vp.w, h: vp.h});
   const go = async h => { await page.goto(page.url().split("#")[0] + h); await page.reload(); await page.waitForTimeout(2000); };
   await go("#v=sky&from=bolta");
+  await page.evaluate(() => window.FFF && FFF.donate && FFF.donate.show()); await page.waitForTimeout(900); // kit 1.8.2: butonul apare abia după utilizare; îl arătăm explicit
   const r = await page.evaluate(() => { const b = document.getElementById("fff-back").getBoundingClientRect(), d = document.querySelector("#tf-donate a").getBoundingClientRect();
     return {back: [b.left, b.top, b.right, b.bottom], bmc: [d.left, d.top, d.right, d.bottom], overlap: !(b.right <= d.left || b.left >= d.right || b.bottom <= d.top || b.top >= d.bottom)}; });
   check(`${vp.w}px: „← înapoi” și Buy Me a Coffee nu se suprapun`, r.overlap === false, r);
   await page.evaluate(() => { window.__bc = 0; document.getElementById("fff-back").addEventListener("click", e => { window.__bc++; e.preventDefault(); }); document.querySelector("#tf-donate a").addEventListener("click", e => { window.__dc = (window.__dc || 0) + 1; e.preventDefault(); }); });
   await page.click("#fff-back", {timeout: 4000});
   check(`${vp.w}px: page.click pe „← înapoi” ajunge la buton (nu la widget)`, (await page.evaluate(() => window.__bc)) === 1 && !(await page.evaluate(() => window.__dc)));
-  await page.click("#tf-donate a", {timeout: 4000});
-  check(`${vp.w}px: widgetul BMC rămâne apăsabil`, (await page.evaluate(() => window.__dc)) === 1);
+  // kit 1.8.2: butonul se așază doar într-un loc liber; dacă pe vederea cerului nu e niciunul, rămâne ascuns (nu acoperă nimic)
+  const bmcVisible = await page.evaluate(() => !!(window.FFF && FFF.donate && FFF.donate.state().visible));
+  if (bmcVisible) {
+    await page.click("#tf-donate a", {timeout: 4000});
+    check(`${vp.w}px: widgetul BMC rămâne apăsabil`, (await page.evaluate(() => window.__dc)) === 1);
+  } else {
+    check(`${vp.w}px: widgetul BMC ascuns când nu există loc liber (nu acoperă nimic)`, await page.evaluate(() => getComputedStyle(document.querySelector("#tf-donate")).visibility === "hidden"));
+  }
   await browser.close();
 }
 const {browser, page, st} = await launch();
