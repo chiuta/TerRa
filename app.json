@@ -24,10 +24,11 @@
     "WebGL"
   ],
   "storageKeys": [
-    "terra.lang"
+    "terra.lang",
+    "terra.red"
   ],
-  "sizeBytes": 3448292,
-  "sha256": "6f815abb5bcc8b74f24439181de4f9087c37ca4ea4f4fd95333e8134ce067421",
+  "sizeBytes": 3450453,
+  "sha256": "dc935bfe11cddc9c00eb1f13e0efd7a0dca11236e12d60aa967bb3f11d79d497",
   "csp": {
     "present": true,
     "directives": {
