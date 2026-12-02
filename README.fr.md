@@ -122,7 +122,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur. La position du Solei
 
 ## Licence
 
-MIT — voir le fichier LICENSE
+Apache-2.0 — voir le fichier LICENSE
 
 ## Audit
 

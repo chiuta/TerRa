@@ -122,7 +122,7 @@ Scarica `index.html` e aprilo nel browser. La posizione del Sole, della Luna, de
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Audit
 

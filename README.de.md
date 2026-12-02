@@ -122,7 +122,7 @@ Lade `index.html` herunter und öffne sie im Browser. Die Position von Sonne, Mo
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Audit
 

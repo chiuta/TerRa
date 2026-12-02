@@ -122,7 +122,7 @@ Descarga `index.html` y ábrelo en el navegador. La posición del Sol, la Luna y
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Auditoría
 
