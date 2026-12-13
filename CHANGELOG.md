@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Nepublicat
+
+- Încărcarea unui fișier TLE propriu: fișierele de peste 5 MB sunt refuzate, eroarea de citire și „format TLE invalid” sunt acum traduse în toate limbile, iar același fișier poate fi ales din nou imediat. Test nou `tests/tle-file-limits.test.mjs`.
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
