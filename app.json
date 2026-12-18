@@ -26,8 +26,8 @@
   "storageKeys": [
     "terra.lang"
   ],
-  "sizeBytes": 3471809,
-  "sha256": "a8e89d8b96286dc7e41ed5733d4c808e6025609361a5d70ea8acbdfedd7055b9",
+  "sizeBytes": 3501401,
+  "sha256": "18165cc616efe707fc544b7d531565a52c891e81922b2dac83ccfb65ea30ab97",
   "csp": {
     "present": true,
     "directives": {
@@ -74,6 +74,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -94,6 +95,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -108,5 +110,16 @@
       "rule": "i18n-parity",
       "reason": "Fals pozitiv: RUMB_L este un tabel rar de înlocuiri ale literelor cardinale (N/E/S/W) pentru punctele busolei; o literă lipsă înseamnă „aceeași literă ca în engleză” (compass16 cade pe RUMB_EN). Ex.: en are {} intenționat, iar ro/fr/it/es/pt înlocuiesc doar W."
     }
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
