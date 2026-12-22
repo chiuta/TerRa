@@ -26,8 +26,8 @@
   "storageKeys": [
     "terra.lang"
   ],
-  "sizeBytes": 3505454,
-  "sha256": "33cd4c163bb9cd7d8665bafe6acd7e0eb74c838f92aaaa0f2628468ee0baa8ae",
+  "sizeBytes": 3506776,
+  "sha256": "727285f8e12f2739fdfa04a53ed2b53dd6c12f3087123b8aaaa4bbab370faead",
   "csp": {
     "present": true,
     "directives": {
