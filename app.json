@@ -26,13 +26,13 @@
   "storageKeys": [
     "terra.lang"
   ],
-  "sizeBytes": 3503016,
-  "sha256": "9c2e23f9481a113a43a5bcbe406b9b24e1acc13995e823f915e9078d57e0c9df",
+  "sizeBytes": 3505454,
+  "sha256": "33cd4c163bb9cd7d8665bafe6acd7e0eb74c838f92aaaa0f2628468ee0baa8ae",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob: https:",
       "connect-src": "'self' data: blob: https:",
