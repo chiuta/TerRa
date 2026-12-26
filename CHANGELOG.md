@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## 2.4.1 — 2026-12-27
+
+- Corecție: la o dată aflată la mai mult de un an de epoca TLE (de exemplu 1969, din legătura „↗ TerRa” din Horizons, sau 2150) pagina îngheța câteva secunde la fiecare cadru, fiindcă rezonanțele SDP4 erau integrate pas cu pas de la epocă pentru fiecare satelit geosincron sau de 12 h. Integrarea se face acum doar în ±1 an; în afara acestui interval rămân termenii seculari și periodici (pozițiile sateliților nu au oricum sens acolo). În interval rezultatele sunt neschimbate (`tests/sdp4.test.mjs`: 531/531).
+
 ## 2.4.0 — 2026-12-26
 
 - Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
